@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EarLab — Headphone, Earbud &amp; Microphone Test for Android</title>
+<meta name="description" content="Test your Bluetooth earbuds, wireless headphones and microphone on Android: left/right channel check, balance comparison, Bluetooth audio delay estimate, ANC test, frequency response and PDF reports.">
+<link rel="canonical" href="https://krixoko.github.io/earlab-privacy/app.html">
+<link rel="alternate" hreflang="en" href="https://krixoko.github.io/earlab-privacy/app.html">
+<link rel="alternate" hreflang="de" href="https://krixoko.github.io/earlab-privacy/app-de.html">
+<link rel="alternate" hreflang="x-default" href="https://krixoko.github.io/earlab-privacy/app.html">
+<link rel="icon" type="image/png" href="assets/icon-512.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EarLab — Headphone, Earbud &amp; Mic Test for Android">
+<meta property="og:description" content="Left/right stereo check, balance comparison, Bluetooth latency estimate, noise cancelling (ANC) test, mic spectrum &amp; WAV export, and warranty complaint PDFs.">
+<meta property="og:url" content="https://krixoko.github.io/earlab-privacy/app.html">
+<meta property="og:image" content="https://krixoko.github.io/earlab-privacy/assets/feature.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "EarLab: Headphone & Mic Test",
+  "operatingSystem": "Android 9.0+",
+  "applicationCategory": "UtilitiesApplication",
+  "inLanguage": "en",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=de.earlab",
+  "installUrl": "https://play.google.com/store/apps/details?id=de.earlab",
+  "url": "https://krixoko.github.io/earlab-privacy/app.html",
+  "image": "https://krixoko.github.io/earlab-privacy/assets/icon-512.png",
+  "author": { "@type": "Person", "name": "Alex Ovcinnikov" }
+}
+</script>
+<style>
+:root{--navy:#15253E;--blue:#2457D6;--bg:#F7F8F9;--card:#FFFFFF;--ink:#111317;--muted:#5B6472;--border:#E2E6EC}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--navy);color:#fff;padding:24px 20px 56px}
+.wrap{max-width:960px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:40px;font-size:14px}
+nav a{color:#D4DFF2;text-decoration:none}
+nav a:hover{color:#fff;text-decoration:underline}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px;color:#fff}
+.brand img{width:40px;height:40px;border-radius:10px}
+.nav-links{display:flex;gap:18px;flex-wrap:wrap}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:32px;align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+h1{margin:0 0 14px;font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-0.02em}
+.lead{margin:0 0 24px;color:#C8D5EB;font-size:18px;line-height:1.5}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.play-btn{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--navy);font-weight:700;padding:13px 22px;border-radius:12px;text-decoration:none;box-shadow:0 4px 18px rgba(0,0,0,.22)}
+.play-btn:hover{background:#EEF3FC}
+.play-btn small{display:block;font-size:11px;font-weight:600;color:#475467;text-transform:uppercase;letter-spacing:.04em;line-height:1.1}
+.play-btn span{font-size:16px;line-height:1.2}
+.pill{display:inline-block;font-size:13px;color:#C8D5EB;border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px}
+.hero-art img{width:100%;height:auto;border-radius:14px;border:1px solid rgba(255,255,255,.14);display:block}
+main{padding:48px 20px 64px}
+h2{font-size:24px;margin:0 0 18px;letter-spacing:-0.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-bottom:44px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px}
+.card h3{margin:0 0 8px;font-size:17px;color:var(--navy)}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.note{background:#EEF3FC;border:1px solid #D1E0FA;border-radius:14px;padding:20px 22px;margin-bottom:44px}
+.note h2{font-size:18px;margin-bottom:8px;color:var(--navy)}
+.note p{margin:0;color:#27354D;font-size:15px}
+.faq{display:grid;gap:12px;margin-bottom:44px}
+details{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 18px}
+summary{font-weight:600;cursor:pointer;color:var(--navy)}
+details p{margin:10px 0 0;color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--border);padding:28px 20px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+footer a{color:var(--blue);text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="app.html"><img src="assets/icon-512.png" alt="EarLab icon"><span>EarLab</span></a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#faq">FAQ</a>
+        <a href="index.html">Privacy Policy</a>
+        <a href="app-de.html">Deutsch</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <h1>Test your headphones, earbuds &amp; microphone in seconds</h1>
+        <p class="lead">Check left and right stereo channels, spot a quieter earbud, estimate Bluetooth audio delay, inspect noise cancelling (ANC), and export clean PDF reports — completely local on Android.</p>
+        <div class="cta-row">
+          <a class="play-btn" href="https://play.google.com/store/apps/details?id=de.earlab" rel="noopener">
+            <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2457D6" d="M3 2.7v18.6c0 .7.8 1.1 1.4.7l15.4-9.3c.6-.3.6-1.1 0-1.4L4.4 2C3.8 1.6 3 2 3 2.7z"/></svg>
+            <div><small>Get it on</small><span>Google Play</span></div>
+          </a>
+          <span class="pill">Android 9+ · 33 languages · No account</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/feature.png" alt="EarLab Headphone and Microphone Test feature graphic">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section id="features">
+      <h2>What you can test with EarLab</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Left / Right &amp; Stereo Check</h3>
+          <p>Play each channel individually and follow an 8-step guided sound check covering balance, sweep, bass, phase, noise, stereo movement and distortion.</p>
+        </article>
+        <article class="card">
+          <h3>Earbud Balance Comparison</h3>
+          <p>Compare the relative volume of your left and right earbud using your phone's microphone to see whether one side has become quieter.</p>
+        </article>
+        <article class="card">
+          <h3>Bluetooth Latency &amp; A/V Sync</h3>
+          <p>Estimate wireless Bluetooth audio delay acoustically and run a tap-along audio/video sync test for videos and mobile games.</p>
+        </article>
+        <article class="card">
+          <h3>Microphone &amp; Spectrum Test</h3>
+          <p>Record up to 30 seconds from your phone or headset mic, view live input level, waveform and spectrum, play back and export a PCM WAV file.</p>
+        </article>
+        <article class="card">
+          <h3>ANC &amp; Relative Frequency Response</h3>
+          <p>Compare how much outside noise Active Noise Cancelling reduces per band and inspect a relative frequency response from bass to treble.</p>
+        </article>
+        <article class="card">
+          <h3>Profiles, Trends &amp; Warranty PDF</h3>
+          <p>Keep history for every pair of headphones, compare two reports side by side, and export PDF, CSV, JSON or a warranty complaint PDF.</p>
+        </article>
+        <article class="card">
+          <h3>Tone Generator (20 Hz – 20 kHz)</h3>
+          <p>Generate sine tones, logarithmic sweeps, bass sweeps, broadband noise, phase checks and channel alternation with custom level and duration.</p>
+        </article>
+        <article class="card">
+          <h3>Bluetooth Connection &amp; Dropout Log</h3>
+          <p>Inspect active audio routes, Bluetooth profile state and PCM formats, and optionally log Bluetooth connection dropouts per device.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="note">
+      <h2>Honest, local measurements</h2>
+      <p>EarLab is not a calibrated laboratory instrument and not a medical hearing test. Acoustic readings include your phone's microphone, headset fit and the room — ideal for comparing setups and spotting defects, not certified values. All measurements and recordings stay on your device unless you choose to share them.</p>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Which headphones and earbuds work with EarLab?</summary>
+          <p>EarLab works with Bluetooth earbuds (TWS), wireless over-ear headphones, neckbands, gaming headsets and wired USB-C or 3.5 mm headphones on Android 9 and later.</p>
+        </details>
+        <details>
+          <summary>How can I check if one earbud is quieter than the other?</summary>
+          <p>Open the guided sound check to compare by ear, or run the Balance measurement to compare left and right output levels using your phone's microphone and save the result to your headphone profile.</p>
+        </details>
+        <details>
+          <summary>Does EarLab upload my recordings or require an account?</summary>
+          <p>No. There is no account and no EarLab server. Measurements, profiles and microphone recordings remain local on your device unless you explicitly export or share them.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>EarLab · Developed by Alex Ovcinnikov</span>
+    <span>
+      <a href="https://play.google.com/store/apps/details?id=de.earlab" rel="noopener">Google Play</a> ·
+      <a href="index.html">Privacy Policy &amp; Imprint</a> ·
+      <a href="app-de.html">Deutsch</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
