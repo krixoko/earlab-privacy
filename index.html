@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EarLab – Privacy</title><style>body{max-width:760px;margin:48px auto;padding:0 24px;background:#f7f7f2;color:#182c25;font:18px/1.65 system-ui}main{white-space:pre-wrap}nav{margin-bottom:24px}a{color:#176b52}</style><nav><a href="app.html">EarLab App</a> · <a href="de.html">Deutsch</a></nav><main>Privacy policy for EarLab
-Last updated: 28 November 2026
+Last updated: 2 December 2026
 
 Controller and contact
 Alex Ovcinnikov
@@ -17,6 +17,8 @@ EarLab requests microphone access for measurements and recordings. Recordings la
 
 Bluetooth and devices
 EarLab reads which audio devices are connected and shows their names and properties. On Android 12 and later, Android requires the "Nearby devices" permission for this. The app does not change the volume.
+
+EarLab keeps the last reported codec and battery readings, their timestamps, and any reference setup you save in private app storage. It uses a locally computed hash of the Bluetooth device address to associate those readings with the same headphones. When you measure signal strength, the app reads available values directly from the connected device. Dropout markers record when you heard an interruption. Clearing app storage or uninstalling EarLab removes these records.
 
 Reports, profiles and settings
 Saved reports, headphone profiles and settings are kept in the app's private storage (database and preferences). A report contains measurement values, the time, the name of the device used, and the manufacturer, model, Android version and app version of your phone. You can delete reports in the app. Automatic Android backup is turned off for EarLab. "Clear storage" in Android or uninstalling removes all local data.
