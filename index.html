@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EarLab – Privacy</title><style>body{max-width:760px;margin:48px auto;padding:0 24px;background:#f7f7f2;color:#182c25;font:18px/1.65 system-ui}main{white-space:pre-wrap}nav{margin-bottom:24px}a{color:#176b52}</style><nav><a href="app.html">EarLab App</a> · <a href="de.html">Deutsch</a></nav><main>Privacy policy for EarLab
-Last updated: 2 December 2026
+Last updated: 8 December 2026
 
 Controller and contact
 Alex Ovcinnikov
@@ -10,30 +10,36 @@ Germany
 Email: kroxoko@gmail.com (also for privacy requests)
 
 What this is
-EarLab tests Bluetooth headphones and speakers. Measurements, audio checks and microphone recordings are processed on your device. The app has no account, server or analytics SDK of its own. Google services support advertising, consent and the optional Play review.
+EarLab tests Bluetooth headphones and speakers. Measurements, audio checks and microphone recordings are processed on your device. The app has no account, server or analytics SDK of its own. Google services support advertising, consent, the optional Play review and the optional purchase that removes ads.
 
 Microphone and audio
-EarLab requests microphone access for measurements and recordings. Recordings last up to 30 seconds and stay in memory until replaced or the app closes. A saved measurement report contains levels and results. When you export or share audio as WAV, the destination you choose can receive it.
+EarLab requests microphone access for measurements and recordings. Recordings last up to 30 seconds and stay in memory until replaced or the app closes. The microphone comparison keeps one phone and one headset recording in memory in the same way. A saved measurement report contains levels and results. When you export or share audio as WAV, the destination you choose can receive it.
 
 Bluetooth and devices
-EarLab reads which audio devices are connected and shows their names and properties. On Android 12 and later, Android requires the "Nearby devices" permission for this. The app does not change the volume.
+EarLab reads which audio devices are connected and shows their names and properties. On Android 12 and later, Android requires the "Nearby devices" permission for this. The app does not change the volume. To explain a quiet or one-sided sound, it reads the media volume and, where Android allows it, the mono audio and balance settings; these values stay on the device.
 
-EarLab keeps the last reported codec and battery readings, their timestamps, and any reference setup you save in private app storage. It uses a locally computed hash of the Bluetooth device address to associate those readings with the same headphones. When you measure signal strength, the app reads available values directly from the connected device. Dropout markers record when you heard an interruption. Clearing app storage or uninstalling EarLab removes these records.
+EarLab keeps the last reported codec and battery readings, their timestamps, and any reference setup you save in private app storage. It uses a locally computed hash of the Bluetooth device address to associate those readings with the same headphones. When you measure signal strength, the app reads available values directly from the connected device. Dropout markers record when you heard an interruption. "Find headphones" plays a tone on the connected headphones and reads their signal strength directly from them; it uses no location permission and no location data. Clearing app storage or uninstalling EarLab removes these records.
 
 Reports, profiles and settings
 Saved reports, headphone profiles and settings are kept in the app's private storage (database and preferences). A report contains measurement values, the time, the name of the device used, and the manufacturer, model, Android version and app version of your phone. You can delete reports in the app. Automatic Android backup is turned off for EarLab. "Clear storage" in Android or uninstalling removes all local data.
 
 Exports
-You can output reports as PDF, CSV or JSON and recordings as WAV. Choose the destination in Android’s file or share picker, including a cloud app. Files prepared for sharing are held in the private cache. On a later share, the app cleans up those files when they are older than 24 hours. Delete exported copies at their destination.
+You can output reports as PDF, CSV or JSON, share a report as a PNG image and output recordings as WAV. Choose the destination in Android’s file or share picker, including a cloud app. Files prepared for sharing are held in the private cache. On a later share, the app cleans up those files when they are older than 24 hours. Delete exported copies at their destination.
+
+Hearing check
+The optional hearing check plays tones through your headphones and stores the level at which you pressed "I hear it" for each ear and frequency, together with the media volume. It runs only on your device, is not a medical test, and the results are saved only if you save a report.
 
 Complaint report and photos
 An optional complaint report can contain the product, serial number, seller, purchase date, your description, selected measurements and up to three photos you pick. EarLab creates the PDF locally. If you share it, the selected destination receives the file.
 
 Optional features
-Connection monitoring: when you start it, a visible foreground service with a notification runs and logs the time and device name of connection drops. Background dropout alerts are off by default. If you turn them on, EarLab stores the time and device name of Bluetooth connects and disconnects and shows notifications (Android asks for the notification permission). You can stop both at any time. The widget and quick tile only start a local quick check.
+Connection monitoring: when you start it, a visible foreground service with a notification runs and logs the time and device name of connection drops. Background dropout alerts are off by default. If you turn them on, EarLab stores the time and device name of Bluetooth connects and disconnects and shows notifications (Android asks for the notification permission). You can stop both at any time. The quick-check widget and quick tile only start a local quick check. The battery widget shows the last battery levels stored in the app. Low-battery alerts are off by default; if you turn them on, or place the battery widget, EarLab checks the battery of connected headphones in the background about every 30 minutes and shortly after they connect, stores the levels locally and shows a notification at 15 % or less.
 
 Advertising (Google AdMob)
-EarLab shows ads from Google's AdMob service: a banner on the overview screens (Tests, Connection, Reports, Profiles, Trends) and occasionally a full-screen ad after a saved report, at most after every third report and at most every five minutes. No ads appear during a measurement or recording, in the settings or in the complaint report. To load ads, the app connects to the internet; for this it holds the permissions INTERNET, ACCESS_NETWORK_STATE and AD_ID. Depending on your choice, Google may process data such as the advertising ID, IP address, device and usage information to deliver ads, prevent fraud and measure their effect. Google is responsible for this under https://policies.google.com/privacy. The ads SDK does not receive your measurements, reports, device names or recordings. Locally, the app only stores a counter and the time of the last full-screen ad to limit how often it appears.
+EarLab shows ads from Google's AdMob service: a banner on the overview screens (Tests, Connection, Reports, Profiles, Trends) and occasionally a full-screen ad after a saved report, at most every three minutes. No ads appear during a measurement or recording, in the settings or in the complaint report. To load ads, the app connects to the internet; for this it holds the permissions INTERNET, ACCESS_NETWORK_STATE and AD_ID. Depending on your choice, Google may process data such as the advertising ID, IP address, device and usage information to deliver ads, prevent fraud and measure their effect. Google is responsible for this under https://policies.google.com/privacy. The ads SDK does not receive your measurements, reports, device names or recordings. Locally, the app only stores a counter and the time of the last full-screen ad to limit how often it appears.
+
+Removing ads (Google Play Billing)
+You can buy "Remove ads" once through Google Play. Google Play handles the payment; the developer does not receive your payment details. The app receives the purchase token and status from Google Play to verify the purchase with Google's signature and remembers locally that ads are removed. After the purchase, EarLab requests no more ads. Payment and purchase records are processed by Google under its own privacy policy.
 
 Consent: Google UMP may contact Google to check consent status before you make a choice. Whether ad requests can be made and which ad types are allowed depends on the region, your choices and the signals returned by Google. When available, use ad privacy settings to change or withdraw your choice for the future. Processing that requires consent relies on Art. 6(1)(a) GDPR and, for device access in Germany, Section 25(1) TDDDG.
 
