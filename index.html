@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EarLab – Privacy</title><style>body{max-width:760px;margin:48px auto;padding:0 24px;background:#f7f7f2;color:#182c25;font:18px/1.65 system-ui}main{white-space:pre-wrap}nav{margin-bottom:24px}a{color:#176b52}</style><nav><a href="app.html">EarLab App</a> · <a href="de.html">Deutsch</a></nav><main>Privacy policy for EarLab
-Last updated: 8 December 2026
+Last updated: 14 December 2026
 
 Controller and contact
 Alex Ovcinnikov
@@ -21,6 +21,8 @@ EarLab keeps the last reported codec and battery readings, their timestamps, and
 
 Reports, profiles and settings
 Saved reports, headphone profiles and settings are kept in the app's private storage (database and preferences). A report contains measurement values, the time, the name of the device used, and the manufacturer, model, Android version and app version of your phone. You can delete reports in the app. Automatic Android backup is turned off for EarLab. "Clear storage" in Android or uninstalling removes all local data.
+
+If you link a profile, EarLab uses the same local Bluetooth address hash to select that profile on reconnection. Battery forecasts use local readings. The device score, speech and harmonic checks are calculated on the phone. The reference report and EQ preferences stay on the device. Sharing EQ settings sends only the band settings to the app you choose.
 
 Exports
 You can output reports as PDF, CSV or JSON, share a report as a PNG image and output recordings as WAV. Choose the destination in Android’s file or share picker, including a cloud app. Files prepared for sharing are held in the private cache. On a later share, the app cleans up those files when they are older than 24 hours. Delete exported copies at their destination.
